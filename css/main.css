@@ -95,12 +95,34 @@ body {
   backface-visibility: hidden;
 }
 .title-secondary:hover {
-  transform: skewY(2deg) skewX(15deg) scale(1.1);
-  text-shadow: 0 0.4rem 0.4rem rgba(0, 0, 0, 0.25);
+  transform: skewY(1deg) skewX(5deg) scale(1.05);
+  text-shadow: 0 0.2rem 0.2rem rgba(0, 0, 0, 0.15);
+}
+
+.title-third {
+  font-size: 2rem;
+  letter-spacing: 0.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.paragraph {
+  font-size: 1.6rem;
+  line-height: 140%;
+  letter-spacing: 0.2rem;
+  font-weight: 400;
 }
 
 .margin-bottom-8rem {
   margin-bottom: 8rem;
+}
+
+.margin-bottom-3rem {
+  margin-bottom: 3rem;
+}
+
+.margin-bottom-1rem {
+  margin-bottom: 1rem;
 }
 
 .header {
@@ -127,7 +149,6 @@ body {
 
 .row {
   max-width: 114rem;
-  background-color: #c45d5d;
   margin: 0 auto;
 }
 .row:not(:last-child) {
@@ -143,7 +164,6 @@ body {
   margin-right: 6rem;
 }
 [class^=col-] {
-  background-color: #5dc47f;
   float: left;
 }
 
@@ -218,4 +238,25 @@ body {
 .btn_animated {
   animation: btnToUp 1s linear 0.5s;
   animation-fill-mode: backwards;
+}
+
+.btn-text:link, .btn-text:visited {
+  font-size: 1.6rem;
+  letter-spacing: 0.2rem;
+  font-weight: 700;
+  color: #A14F03;
+  text-decoration: none;
+  padding: 1rem;
+  border-bottom: 1px solid #A14F03;
+  display: inline-block;
+  transition: all 0.3s ease-in-out;
+}
+.btn-text:hover {
+  background-color: #A14F03;
+  color: #fff;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+  transform: translateY(-0.3rem);
+}
+.btn-text:active {
+  transform: translateY(0rem);
 }/*# sourceMappingURL=main.css.map */
