@@ -1,0 +1,26 @@
+.composition
+    position: relative
+    &__photo
+        width: 55%
+        box-shadow: $box-shadow
+        border-radius: .5rem
+        position: absolute
+        z-index: 5
+        transition: all .5s ease-in-out
+        outline-offset: .5rem
+        &_n1
+            top: 0
+            left: 0
+        &_n2
+            top: 12rem
+            right: 0
+        &_n3
+            top: 20rem
+            left: 0
+        &:hover
+            z-index: 10
+            transform: scale(1.2) translateY(-.1rem)
+            outline: .5rem solid rgba($color-brown-light, 0.9)
+    &:hover &__photo:not(:hover)
+        transform: scale(.9) translateY(1rem)
+        opacity: .5
